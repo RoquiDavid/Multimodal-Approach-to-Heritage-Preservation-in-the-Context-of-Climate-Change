@@ -1,0 +1,84 @@
+Données,NDS,t0,,,,,,,,,,,,,,,,,,,,,,,,,
+Récolte ,,17/4/2024,,,,,,,,,,,,,,,,,,,,,,,,,
+Vue,,Structure/altération initiale,,,,,,Diagnostic état d'altération ICOMOS,,,,,,,,,Colorimétrie,,,Humidité,,,Analyses chimiques,,,,i_0 général_test
+ID,Ref AC,Zone,Matériau,Hauteur sol (cm),Partie sculptée,Commentaire structure,i structure,Aspect général,"A. Fissures, déformations","B. Détachement (boursouflure, eclatement, délitage)","C. Perte de matériel (alvéolisation, érosion, dégats mécaniques, trous)","D. Altération chromatique et dépôt (croute, efflorescence, décoloration..)",E. Colonisation biologique,Commentaire (traiter en audio),i(diag),F. Graffiti,Lmoy,Amoy,Bmoy,H surface boule,percement associé ,% H2O 0-1cm,Sels,,,,
+Précision,,,,,,,,,,"Boursouflure, éclatement, délitage, desquamation, désagrégation ","Alvéolisation, erosion, dégat mécanique, partie manquante, pitting","Croûte, dépôt, efflorescence, patine, encrassement","mousse, lichen, algue, moisissure, plante",,,,,,,,,%,Principaux,Secondaires,,,
+Notation,,,,,Oui/non,,, 0 - 5, 0 - 5, 0 - 5, 0 - 5, 0 - 5, 0 - 5,,moyenne, 0 - 5,Luminance,vert-magenta,bleu-jaune,Trotec,,,,,,,3
+NDS_SO_1,1,SO,Meule origine,0,non,début fissure ,,3,3,2,2,3,0,Grande fissure verticale,"2,67",0,"13,25","5,8","1,4",75,,,thénardite,Trona,Nitre,,3
+NDS_SO_2,2,SO,Meule origine,65,non,,,3,1,2,2,3,0,trou comblés mortier restauration,"2,33",4,"16,1666667","11,9","9,6",65,,,thénardite,Trona,Nitre,,4
+NDS_SO_3,3,SO,Meule origine,125,oui,,,4,3,2,3,3,0,"Fissures horizontales, perte matière","3,17",2,"24,5666667","15,1666667","18,9666667",73,,,thénardite,Trona,Nitre,,1
+NDS_SO_4,4,SO,Vosgien restauré,125,oui,,,1,0,0,0,2,0,Noirceurs bas bloc,"0,67",0,"39,9666667","11,7666667","15,1666667",,,,thénardite,Trona,Nitre,,3
+NDS_SO_5,5,SO,Meule origine,163,non,corniche,,3,0,2,0,3,0,Zone abritée,"1,83",0,"13,5666667","22,8333333","14,9666667",79,,,thénardite,Trona,Nitre,,3
+NDS_SO_6,6,SO,Meule origine,171,non,,,3,1,1,3,3,0,Efflorescences,"2,33",2,"6,3","24,5","7,75",69,,,thénardite,Trona,Nitre,,4
+NDS_SO_7,7,SO,Meule origine,204,non,corniche haute,,4,1,3,2,5,2,,"3,50",0,"13,5666667","12,4333333","7,13333333",81,,,thénardite,Trona,Nitre,,
+NDS_SO_8,8,SO,Vosgien restauré,0,non,,,,,,,,,,#DIV/0!,,"39,1333333","11,8333333","15,2666667",60,,,thénardite,Trona,Nitre,,1
+NDS_SO_9,9,SO,Vosgien restauré,0,non,,,1,0,0,0,2,0,Noirceurs bas bloc,"0,67",0,"35,4","10,5666667","13,2666667",38,,,thénardite,Trona,Nitre,,4
+NDS_SO_10,10,SO,Meule origine,65,non,,,4,4,2,1,4,0,Grosse fissure verticale,"3,17",3,"4,5","6,46666667","0,26666667",70,,,thénardite,Trona,Nitre,,3
+NDS_SO_11,11,SO,Meule origine,125,oui,,,3,2,3,2,4,0,"Mortier restauré avec TDR, plomb en dessous","2,83",3,"7,83333333","7,6","-0,6666667",78,,,thénardite,Trona,Nitre,,3
+NDS_SO_12,12,SO,Meule origine,163,non,corniche,,3,1,4,2,3,0,,"2,67",0,"44,4","15,4666667","15,5",80,,,thénardite,Trona,Nitre,,3
+NDS_SO_13,13,SO,Meule origine,171,non,,,3,1,3,2,2,1,Bloc inséré dans le bloc. Efllorescences blanches ,"2,50",1,"34,0333333","12,5","18,9333333",78,,,thénardite,Trona,Nitre,,4
+NDS_SO_14,14,SO,Vosgien restauré,204,non,corniche haute,,4,1,3,2,5,1,corniche très altérée recouverte efllorescences,"3,33",0,"37,1666667","9,46666667","9,6",89,,,thénardite,Trona,Nitre,,3
+NDS_SO_15,15,SO,Meule origine,20,non,,,3,0,2,2,3,0,partine vernissée noire,"2,17",2,"4,9","2,26666667","-6,1333333",75,,,thénardite,Trona,Nitre,,3
+NDS_SO_16,16,SO,Meule origine,125,oui,,,3,1,4,2,4,0,Bloc à droite TDR,"2,83",3,"23,7","8,4","10,8666667",70,,,thénardite,Trona,Nitre,,3
+NDS_SO_17,17,SO,Meule origine,163,non,corniche,,3,1,2,3,2,0,,"2,33",3,"22,4333333","20,4333333","18,3",76,,,thénardite,Trona,Nitre,,3
+NDS_SO_18,18,SO,Meule origine,171,non,,,3,2,3,2,3,0,Efflorescences blanches surface,"2,67",2,19,16,"13,0666667",75,,,thénardite,Trona,Nitre,,4
+NDS_SO_19,19,SO,Meule origine,204,non,corniche haute,,4,2,2,3,4,2,,"3,50",0,"30,0333333","19,6","18,0333333",85,,,thénardite,Trona,Nitre,,2
+NDS_SO_20,20,SO,Vosgien restauré,0,non,,,2,0,1,1,2,0,,"1,33",0,"44,0333333","8,56666667","12,8333333",45,,,thénardite,Trona,Nitre,,3
+NDS_SO_21,21,SO,Meule origine,65,non,,,3,2,2,2,4,0,Patine noire sur toute la surface,"2,67",4,"18,6","12,2666667","8,23333333",55,,,thénardite,Trona,Nitre,,1
+NDS_SO_22,22,SO,Vosgien restauré,125,oui,,,1,0,0,0,2,0,Noirceurs/efflorescences parties sculptées,"0,67",0,"44,8","15,2","18,1333333",,,,thénardite,Trona,Nitre,,3
+NDS_SO_23,23,SO,Meule origine,163,non,corniche,,3,3,2,1,3,0,Desquamarions proche jointure plomb,"2,50",3,"29,8333333","15,6","9,96666667",76,,,thénardite,Trona,Nitre,,4
+NDS_SO_24,24,SO,Vosgien restauré,171,non,corniche haute,,4,3,4,3,5,3,Croute d'efflorescence avec infestations bilogiques sur toute la surface,"4,33",0,"20,2","11,3666667","11,5",87,,,thénardite,Trona,Nitre,,1
+NDS_SO_25,25,SO,Vosgien restauré,0,non,,,1,0,0,0,2,0,,"0,67",0,"31,8666667","9,03333333","11,4666667",44,,,thénardite,Trona,Nitre,,2
+NDS_SO_26,26,SO,Vosgien restauré,125,oui,,,2,0,0,0,2,0,Efflorescences blanches apparues,"1,00",0,"43,9666667","17,1666667","18,4666667",49,,,thénardite,Trona,Nitre,,4
+NDS_SO_27,27,SO,Meule origine,163,non,corniche,,4,1,3,3,3,0,Desquamations et croutes ,"3,00",3,"27,1333333","14,1","13,0666667",70,,,thénardite,Trona,Nitre,,
+NDS_SO_28,28,SO,Meule origine,171,non,,,,,,,,,,#DIV/0!,,"13,7","12,6333333","4,76666667",50,,,thénardite,Trona,Nitre,,4
+NDS_SO_29,29,SO,Vosgien restauré,204,non,corniche haute,,4,2,3,3,4,3,"Sous corniche très altéré : recouvert efflorescences, croutes","3,83",0,"30,2333333","18,4333333","16,1",60,,,thénardite,Trona,Nitre,,
+NDS_SO_30,30,SO,Meule origine,0,non,,,,,,,,,,#DIV/0!,0,"5,43333333","4,83333333","-0,8",45,,,thénardite,Trona,Nitre,,3
+NDS_SO_31,31,SO,Meule origine,65,non,,,3,3,1,1,4,0,Grès noirci,"2,50",2,"12,6333333","11,3666667","4,23333333",50,,,thénardite,Trona,Nitre,,3
+NDS_SO_32,32,SO,Meule origine,163,oui,,,3,3,2,3,3,0,"partie sculptée erodée, parties manquantes","2,83",,"6,7","11,6","2,4",60,,,thénardite,Trona,Nitre,,3
+NDS_SO_33,33,SO,Meule origine,171,non,"Grès jaune, rajout",,3,3,3,1,3,0,"Délitage, desquamation et efflorescences blanches + noircissements","2,67",0,Pas fait,Pas,Pas,75,,,thénardite,Trona,Nitre,,3
+NDS_NE_34,34,NE,Meule origine,0,non,,,3,1,1,3,4,0,Microfissures ou griffes taille ? Petits trous erosion surface. Fientes pigeons coulures,"2,50",0,"17,2","6,16666667","2,5",57,,,gypse,Syngénite,Nitre,,1
+NDS_NE_35,35,NE,Vosgien restauré,60,non,,,1,0,0,1,1,0,Légères variations chromatiques,"0,67",0,"47,5","12,8333333","16,1",29,,,gypse,Syngénite,Nitre,,1
+NDS_NE_36,36,NE,Vosgien restauré,120,oui,,,1,0,0,2,1,0,Noircissement zones protégées,"0,83",1,"46,5","17,2333333","20,4",32,,,gypse,Syngénite,Nitre,,2
+NDS_NE_37,37,NE,Meule origine,159,,corniche,,2,0,2,3,1,0,Desquaamation et perte matière corniche,"1,67",,"54,9333333","11,1","25,3333333",75,,,gypse,Syngénite,Nitre,,1
+NDS_NE_38,38,NE,Meule origine,171,,grès bigarré,,1,0,1,2,1,0,Légers trous érosion différentielle,"1,00",1,43,"17,2","16,6",55,,,gypse,Syngénite,Nitre,,3
+NDS_NE_39,39,NE,Vosgien restauré,204,,corniche haute,,3,1,2,3,4,0,"Croutes noires, efflorescences et desquamations","2,67",,"52,7","17,8666667","17,3333333",70,,,gypse,Syngénite,Nitre,,4
+NDS_NE_40,40,NE,Meule origine,0,,,,4,0,0,3,4,0,"Parties manquantes comblées, bloc recouvert patine noire, fientes","2,50",,"7,1","5,33333333","-0,9",45,,,gypse,Syngénite,Nitre,,1
+NDS_NE_41,41,NE,Vosgien restauré,30,,,,1,0,0,0,2,0,Bloc non altéré mais coulure fientes pigeons,"0,67",,"48,8333333","7,06666667","8,63333333",31,,,gypse,Syngénite,Nitre,,1
+NDS_NE_42,42,NE,Vosgien restauré,60,,,,1,1,1,1,2,0,Bloc non altéré mais coulure fientes pigeons,"1,17",0,"51,5666667","12,7333333","12,5",28,,,gypse,Syngénite,Nitre,,1
+NDS_NE_43,43,NE,Meule restauré,120,oui,,,1,0,0,0,1,0,Légers noircissements zones abritées,"0,50",0,"47,2333333","12,0666667","11,1",40,,,gypse,Syngénite,Nitre,,3
+NDS_NE_44,44,NE,Meule origine,159,,corniche,,3,1,3,3,2,0,"Délitage, parties manquantes haut corniche","2,50",0,"54,5","9,4","16,4333333",75,,,gypse,Syngénite,Nitre,,2
+NDS_NE_45,45,NE,Meule origine,171,,,,2,1,2,2,1,0,Légères desquamations,"1,67",2,"43,8333333","10,3666667","16,6",57,,,gypse,Syngénite,Nitre,,4
+NDS_NE_46,46,NE,Vosgien restauré,204,,corniche haute,,4,1,2,4,4,2,"Efflorescences blanches, croutes noites, alvéolisation","3,50",0,"54,2333333","18,4","19,7333333",72,,,gypse,Syngénite,Nitre,,1
+NDS_NE_47,47,NE,Vosgien restauré,20,,,,1,0,0,0,1,0,,"0,50",0,36,"10,1666667","10,6",25,,,gypse,Syngénite,Nitre,,2
+NDS_NE_48,48,NE,Meule origine,60,,,,2,2,0,2,3,0,"Fissure en haut à droite bloc, coulures fientes, trou rebouché","1,83",2,"23,9","7,1","7,13333333",36,,,gypse,Syngénite,Nitre,,1
+NDS_NE_49,49,NE,Vosgien restauré,120,oui,,,1,0,1,0,2,0,"légère coulure fiente, grès tacheté","0,83",0,"51,9333333","15,0333333","16,4333333",22,,,gypse,Syngénite,Nitre,,2
+NDS_NE_50,50,NE,Meule origine,159,,corniche,,2,1,0,2,1,0,Légères desquamations,"1,33",1,"43,0333333","14,3","15,8333333",59,,,gypse,Syngénite,Nitre,,2
+NDS_NE_51,51,NE,Meule origine,171,,blason sculpté,,2,3,0,1,1,0,"Micro fissures surface, beaucoup graffitis, encroutement zone protégée","1,50",3,"38,1666667","14,6","13,5666667",50,,,gypse,Syngénite,Nitre,,3
+NDS_NE_52,52,NE,Vosgien restauré,204,,corniche haute,,3,0,2,3,3,0,"Efflorescences blanches, croute noire","2,33",0,"51,8666667","17,5666667","18,6666667",68,,,gypse,Syngénite,Nitre,,3
+NDS_NE_53,53,NE,Meule origine,0,,,,3,0,1,2,4,0,"Recouvert patine noire, trous comblés","2,17",0,"14,4","6,16666667","2,13333333",35,,,gypse,Syngénite,Nitre,,1
+NDS_NE_54,54,NE,Vosgien restauré,30,,bloc rajout,,1,0,0,1,1,0,Erosion trous,"0,67",0,"45,4666667","13,8333333","16,6333333",35,,,gypse,Syngénite,Nitre,,0
+NDS_NE_55,55,NE,Vosgien restauré,30,,,,0,0,0,0,0,0,,"0,00",0,"41,6666667","11,3666667","15,1666667",35,,,gypse,Syngénite,Nitre,,1
+NDS_NE_56,56,NE,Vosgien restauré,60,,,,1,0,0,1,1,0,"Efflorescences blanches en haut, marques griffes","0,67",0,"48,7","14,2333333","14,4333333",21,,,gypse,Syngénite,Nitre,,1
+NDS_NE_57,57,NE,Vosgien restauré,120,,,,1,0,0,2,1,0,Détachement en bas partie sculptée,"0,83",1,"53,1333333","15,0333333","14,9333333",27,,,gypse,Syngénite,Nitre,,3
+NDS_NE_58,58,NE,Meule origine,60,non,,,3,2,0,3,3,0,Microfissures surface,"2,33",3,"36,7","3,8","10,8666667",65,,,gypse,Syngénite,Nitre,,3
+NDS_NE_59,59,NE,Meule origine,159,non,corniche,,3,2,3,2,2,0,Delitage,"2,50",0,"54,8333333","8,73333333","22,1",75,,,gypse,Syngénite,Nitre,,2
+NDS_NE_60,60,NE,Meule origine,171,non,,,2,1,2,2,1,0,"Délitage en haut à droite, desquamation","1,67",2,"52,5333333","9,4","15,9",60,,,gypse,Syngénite,Nitre,,4
+NDS_NE_61,61,NE,Vosgien restauré,204,non,corniche haute,,4,0,1,2,4,0,Croute noire,"2,50",0,"44,3","14,2","15,5666667",57,,,gypse,Syngénite,Nitre,,1
+NDS_NE_62,62,NE,Vosgien restauré,0,non,,,1,0,0,0,1,0,,"0,50",,"42,7666667","15,2666667","15,9333333",31,,,gypse,Syngénite,Nitre,,1
+NDS_NE_63,63,NE,Vosgien restauré,60,non,,,1,0,0,0,2,0,apparition efflorescences claires,"0,67",,"52,3","12,0333333","13,8333333",25,,,gypse,Syngénite,Nitre,,2
+NDS_NE_64,64,NE,Meule origine,120,oui,,,2,1,3,3,2,0,"Eclatement, erosion partie sculptée, croute noire parties protégées","2,17",,"32,2","16,1666667","14,4333333",70,,,gypse,Syngénite,Nitre,,2
+NDS_NE_65,65,NE,Meule origine,159,non,corniche,,2,1,2,2,3,0,Croute noire,"2,00",0,32,"4,63333333","5,5",72,,,gypse,Syngénite,Nitre,,2
+NDS_NE_66,66,NE,Meule origine,171,non,,,2,1,2,2,1,0,Délitage,"1,67",,"43,9333333",13,"15,2",60,,,gypse,Syngénite,Nitre,,4
+NDS_NE_67,67,NE,Meule origine,204,non,corniche haute,,4,2,3,4,4,2,"Gros trou, croutes noires, parties manquantes, alveolisations, efflorescences","3,83",0,"34,9333333","13,6333333","15,6666667",75,,,gypse,Syngénite,Nitre,,2
+NDS_NE_68,68,NE,Meule origine,0,non,,,2,0,0,1,3,0,,"1,33",1,"104,4","3,76666667","8,13333333",47,,,gypse,Syngénite,Nitre,,2
+NDS_NE_69,69,NE,Meule origine,30,non,angle comblé et remplissage,,2,2,1,2,2,,,"2,13",2,"21,8666667","9,16666667","6,66666667",43,,,gypse,Syngénite,Nitre,,2
+NDS_NE_70,70,NE,Meule origine,120,oui,,,2,2,1,2,2,0,Noircissement zones protégées,"1,83",2,"42,6666667","14,0333333","15,3666667",,,,gypse,Syngénite,Nitre,,0
+NDS_temoin_71,71,Bloc témoin,Grès vosgien,0,non,cube ,,0,,,,,,,"0,00",0,,,,,,,,,,,0
+NDS_temoin_72,71,Bloc témoin,Grès Staub,0,non,cube ,,0,,,,,,,"0,00",0,,,,,,,,,,,0
+NDS_temoin_73,71,Bloc témoin,Grès Bitburg,0,non,cube ,,0,,,,,,,"0,00",0,,,,,,,,,,,0
+NDS_temoin_74,71,Bloc témoin,Calcaire d'estaillade,0,non,cube ,,0,,,,,,,"0,00",0,,,,,,,,,,,0
+NDS_temoin_75,71,Bloc témoin,Calcaire d'estaillade,0,non,cube ,,0,,,,,,,"0,00",0,,,,,,,,,,,0
+NDS_temoin_76,71,Bloc témoin,Calcaire barutel,0,non,cube ,,0,,,,,,,"0,00",0,,,,,,,,,,,0
+NDS_temoin_77,71,Bloc témoin,Calcaire barutel,0,non,cube ,,0,,,,,,,"0,00",0,,,,,,,,,,,0
+NDS_temoin_78,71,Bloc témoin,Granite,0,non,cube ,,0,,,,,,,"0,00",0,,,,,,,,,,,
