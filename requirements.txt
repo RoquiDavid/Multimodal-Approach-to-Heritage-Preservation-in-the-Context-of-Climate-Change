@@ -5,3 +5,5 @@ scikit-learn==1.6.1
 matplotlib==3.9.2
 seaborn==0.13.2
 transformers==4.50.0
+pillow-heif
+pyheif
