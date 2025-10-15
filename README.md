@@ -23,6 +23,7 @@ The proposed method introduces an **Adaptive Barlow Twins loss** combined with *
 ├── training.py # Training loop and evaluation routines
 ├── reporting.py # Visualization and result reporting
 ├── main.py # Complete experimental pipeline
+├── feature_extraction.py # Feature extraction and dataset creation
 ├── requirements.txt # Package dependencies
 └── data/ # (Expected data directory)
 </pre>
